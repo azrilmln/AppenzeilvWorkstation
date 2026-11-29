@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Appenzeilv Workstation — Multi-Agent Command Center">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#191918"/><stop offset="1" stop-color="#141413"/>
+    </linearGradient>
+    <linearGradient id="ribbon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F5DEC4"/><stop offset="1" stop-color="#D97757"/>
+    </linearGradient>
+    <style>
+      .pulse { animation: pulse 2.4s ease-in-out infinite; }
+      .flow { stroke-dasharray: 6 10; animation: flow 3s linear infinite; }
+      .fade { animation: fade 3.6s ease-in-out infinite; }
+      @keyframes pulse { 0%,100% { opacity:.35 } 50% { opacity:1 } }
+      @keyframes flow { to { stroke-dashoffset:-32 } }
+      @keyframes fade { 0%,100% { opacity:.7 } 50% { opacity:1 } }
+    </style>
+  </defs>
+  <rect width="1200" height="340" rx="24" fill="url(#bg)"/>
+  <g stroke="#2F2E2A" stroke-width="1" opacity=".5">
+    <path d="M0 80H1200M0 170H1200M0 260H1200"/>
+    <path d="M300 0V340M600 0V340M900 0V340"/>
+  </g>
+  <g transform="translate(80 78)">
+    <path d="M18 100 L60 12 L100 100" fill="none" stroke="url(#ribbon)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M42 70 H78" stroke="#D97757" stroke-width="14" stroke-linecap="round"/>
+  </g>
+  <text x="250" y="150" fill="#ECEBE6" font-family="Inter,Helvetica,Arial,sans-serif" font-size="52" font-weight="700">Appenzeilv Workstation</text>
+  <text x="252" y="205" fill="#D97757" font-family="ui-monospace,monospace" font-size="26" letter-spacing="1">Multi-Agent Command Center</text>
+  <text x="252" y="250" fill="#9B9991" font-family="Inter,Helvetica,Arial,sans-serif" font-size="18">Local-first · Zero telemetry · Claude Code, OpenCode, Gemini, Codex</text>
+  <g class="flow" fill="none" stroke="#D97757" stroke-width="2">
+    <path d="M760 250 C830 190 880 300 950 230 S1080 180 1140 240"/>
+    <path d="M760 120 C840 170 900 80 980 140 S1090 200 1140 130"/>
+  </g>
+  <g fill="#D97757">
+    <circle class="pulse" cx="800" cy="238" r="5"/><circle class="pulse" cx="890" cy="274" r="5"/>
+    <circle class="pulse" cx="990" cy="222" r="5"/><circle class="pulse" cx="1100" cy="204" r="5"/>
+  </g>
+  <g class="fade" fill="#ECEBE6" font-family="ui-monospace,monospace" font-size="13">
+    <text x="790" y="90">CLAUDE ●</text><text x="930" y="100">OPENCODE ●</text><text x="1060" y="90">GEMINI ●</text>
+  </g>
+</svg>
