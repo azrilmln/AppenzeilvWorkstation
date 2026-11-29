@@ -68,6 +68,28 @@ Debian:
 sudo dpkg -i Appenzeilv-Workstation-*.deb
 ```
 
+### First-Launch OS Verification
+
+Every release ships a `SHA256SUMS.txt` alongside the installers and `latest*.yml` / `.blockmap` files. Verify your download before opening it:
+
+```bash
+# Windows (PowerShell)
+Get-FileHash .\Appenzeilv-Workstation-*.exe -Algorithm SHA256
+# macOS / Linux
+shasum -a 256 Appenzeilv-Workstation-*
+```
+
+Compare the printed hash with the matching line in `SHA256SUMS.txt`. This is an independently signed indie release, so your OS may show a one-time prompt:
+
+- **Windows SmartScreen:** *More info → Run anyway*.
+- **macOS Gatekeeper:** right-click the app → **Open**, or clear the quarantine attribute:
+  ```bash
+  xattr -cr "/Applications/Appenzeilv Workstation.app"
+  ```
+- **Linux:** mark the AppImage executable (`chmod +x`) before launching.
+
+No account, telemetry, or background service is required to complete first launch.
+
 ## Privacy
 
 The workstation runs fully locally. The only optional network request is a short-lived fetch of the public `control.json` policy, which falls back to a cached copy offline. Source code is private; this repository contains only releases and public policy.
