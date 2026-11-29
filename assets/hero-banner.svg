@@ -27,13 +27,19 @@
   <text x="250" y="150" fill="#ECEBE6" font-family="Inter,Helvetica,Arial,sans-serif" font-size="52" font-weight="700">Appenzeilv Workstation</text>
   <text x="252" y="205" fill="#D97757" font-family="ui-monospace,monospace" font-size="26" letter-spacing="1">Multi-Agent Command Center</text>
   <text x="252" y="250" fill="#9B9991" font-family="Inter,Helvetica,Arial,sans-serif" font-size="18">Local-first · Zero telemetry · Claude Code, OpenCode, Gemini, Codex</text>
-  <g class="flow" fill="none" stroke="#D97757" stroke-width="2">
-    <path d="M760 250 C830 190 880 300 950 230 S1080 180 1140 240"/>
-    <path d="M760 120 C840 170 900 80 980 140 S1090 200 1140 130"/>
+  <g class="flow" fill="none" stroke="#D97757" stroke-width="2" stroke-dasharray="6 10">
+    <path d="M760 250 C830 190 880 300 950 230 S1080 180 1140 240">
+      <animate attributeName="stroke-dashoffset" from="0" to="-32" dur="3s" repeatCount="indefinite"/>
+    </path>
+    <path d="M760 120 C840 170 900 80 980 140 S1090 200 1140 130">
+      <animate attributeName="stroke-dashoffset" from="0" to="-32" dur="3.6s" repeatCount="indefinite"/>
+    </path>
   </g>
   <g fill="#D97757">
-    <circle class="pulse" cx="800" cy="238" r="5"/><circle class="pulse" cx="890" cy="274" r="5"/>
-    <circle class="pulse" cx="990" cy="222" r="5"/><circle class="pulse" cx="1100" cy="204" r="5"/>
+    <circle class="pulse" cx="800" cy="238" r="5"><animate attributeName="opacity" values=".35;1;.35" dur="2.4s" repeatCount="indefinite"/></circle>
+    <circle class="pulse" cx="890" cy="274" r="5"><animate attributeName="opacity" values=".35;1;.35" dur="2.4s" begin=".4s" repeatCount="indefinite"/></circle>
+    <circle class="pulse" cx="990" cy="222" r="5"><animate attributeName="opacity" values=".35;1;.35" dur="2.4s" begin=".8s" repeatCount="indefinite"/></circle>
+    <circle class="pulse" cx="1100" cy="204" r="5"><animate attributeName="opacity" values=".35;1;.35" dur="2.4s" begin="1.2s" repeatCount="indefinite"/></circle>
   </g>
   <g class="fade" fill="#ECEBE6" font-family="ui-monospace,monospace" font-size="13">
     <text x="790" y="90">CLAUDE ●</text><text x="930" y="100">OPENCODE ●</text><text x="1060" y="90">GEMINI ●</text>

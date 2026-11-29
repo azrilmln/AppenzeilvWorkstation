@@ -16,19 +16,21 @@ A sovereign, local-first desktop command center for parallel AI coding agents. R
   <img src="assets/workspace-preview.svg" alt="Animated workspace preview" width="100%">
 </p>
 
-## Feature matrix
+## Built for momentum
 
-| Capability | What you get |
-|---|---|
-| **Chat-first workspace** | Distraction-free agent chat, starter prompts, inline reasoning and tool-call trace |
-| **Adaptive agents** | Auto-detects installed CLIs; never defaults to a missing binary; engine switcher with green readiness dots |
-| **Parallel worktrees** | Launch 2–3 isolated worktree sessions and monitor them side by side in Split View |
-| **Inspector drawer** | Files, Changes, Artifacts, Live App and Terminal in a slim, scrollable right rail |
-| **Universal attach** | Native multi-file picker, drag-and-drop and clipboard paste; images and source files become CLI context |
-| **Subagents** | Live worker counter, inline popover and `Alt+J` jump to approvals |
-| **Developer Studio** | Key Studio, Remote Control Builder, Agent Matrix and user sandbox (developer license only) |
-| **Security** | Ed25519 machine-bound licensing, local loopback OAuth, strict CSP, Electron fuses, V8 bytecode protection |
-| **Privacy** | No analytics, no telemetry, no auto-update calls |
+<div>
+  <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:12px;">
+    <div style="border:1px solid #2F2E2A; border-radius:14px; padding:16px; background:#191918;"><b style="color:#D97757;">Chat-first canvas</b><br>Distraction-free agent chat, starter prompts, inline reasoning and tool-call trace.</div>
+    <div style="border:1px solid #2F2E2A; border-radius:14px; padding:16px; background:#191918;"><b style="color:#D97757;">Adaptive engines</b><br>Auto-detects installed CLIs. Never defaults to a missing binary; Ready / Not installed at a glance.</div>
+    <div style="border:1px solid #2F2E2A; border-radius:14px; padding:16px; background:#191918;"><b style="color:#D97757;">Parallel worktrees</b><br>Launch isolated worktree sessions and monitor them side by side in Split View.</div>
+    <div style="border:1px solid #2F2E2A; border-radius:14px; padding:16px; background:#191918;"><b style="color:#D97757;">Slim inspector</b><br>Files, Changes, Live App and Terminal in a scrollable right rail, collapsed by default.</div>
+    <div style="border:1px solid #2F2E2A; border-radius:14px; padding:16px; background:#191918;"><b style="color:#D97757;">Universal attach</b><br>Native multi-file picker, drag-and-drop and clipboard paste for any file or image.</div>
+    <div style="border:1px solid #2F2E2A; border-radius:14px; padding:16px; background:#191918;"><b style="color:#D97757;">Live subagents</b><br>Worker counter, detail popover and <code>Alt+J</code> jump to the next approval.</div>
+    <div style="border:1px solid #2F2E2A; border-radius:14px; padding:16px; background:#191918;"><b style="color:#D97757;">Developer Studio</b><br>Key Studio, Remote Control Builder and Agent Matrix for developer-licensed users.</div>
+    <div style="border:1px solid #2F2E2A; border-radius:14px; padding:16px; background:#191918;"><b style="color:#D97757;">Sovereign security</b><br>Ed25519 machine-bound licensing, loopback OAuth, fuses and V8 bytecode protection.</div>
+    <div style="border:1px solid #2F2E2A; border-radius:14px; padding:16px; background:#191918;"><b style="color:#D97757;">Zero telemetry</b><br>No analytics, no tracking, no auto-update calls. Your code stays on your machine.</div>
+  </div>
+</div>
 
 ## 1-Click GitHub activation
 
