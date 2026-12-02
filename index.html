@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Appenzeilv Workstation — Download</title>
+<meta name="description" content="Appenzeilv Workstation: sovereign, local-first desktop command center for parallel AI coding agents. Download for Windows, macOS, and Linux. Free & MIT-licensed." />
+<style>
+  :root { --bg:#161618; --panel:#1C1C1F; --accent:#D97757; --text:#EAEAEF; --muted:#9A9AA6; --border:rgba(255,255,255,0.08); }
+  * { box-sizing:border-box; }
+  html,body { margin:0; padding:0; background:var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+  a { color:var(--accent); }
+  .wrap { max-width:1040px; margin:0 auto; padding:48px 24px 72px; }
+  header.hero { text-align:center; padding:40px 16px 32px; }
+  .mark { width:72px; height:72px; border-radius:18px; background:linear-gradient(135deg,var(--accent),#E0A958); display:inline-flex; align-items:center; justify-content:center; font-weight:800; font-size:34px; color:#161618; box-shadow:0 12px 40px rgba(217,119,87,0.35); }
+  h1 { font-size:40px; line-height:1.1; margin:18px 0 8px; letter-spacing:-0.5px; }
+  .tagline { color:var(--muted); font-size:17px; max-width:640px; margin:0 auto; }
+  .pill { display:inline-block; margin-top:14px; padding:4px 12px; border:1px solid var(--border); border-radius:999px; font-size:12px; color:var(--muted); background:var(--panel); }
+  .download-zone { background:var(--panel); border:1px solid var(--border); border-radius:18px; padding:28px; margin:28px 0; text-align:center; }
+  .btn { display:inline-flex; align-items:center; gap:10px; padding:14px 22px; border-radius:12px; font-weight:600; font-size:16px; border:1px solid transparent; cursor:pointer; text-decoration:none; margin:6px; transition:transform .08s ease, background .15s ease; }
+  .btn:hover { transform:translateY(-1px); }
+  .btn-primary { background:var(--accent); color:#161618; }
+  .btn-ghost { background:transparent; color:var(--text); border-color:var(--border); }
+  .os-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin-top:22px; text-align:left; }
+  .os-card { background:var(--bg); border:1px solid var(--border); border-radius:14px; padding:16px; }
+  .os-card h3 { margin:0 0 6px; font-size:15px; }
+  .os-card p { margin:0 0 10px; color:var(--muted); font-size:12px; }
+  .os-card .btn { margin:4px 6px 0 0; padding:9px 14px; font-size:13px; }
+  .detected { font-size:13px; color:var(--muted); margin-top:10px; }
+  .features { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:14px; margin-top:18px; }
+  .feature { background:var(--panel); border:1px solid var(--border); border-radius:14px; padding:18px; }
+  .feature h3 { margin:0 0 8px; font-size:15px; color:var(--accent); }
+  .feature p { margin:0; color:var(--muted); font-size:13px; line-height:1.55; }
+  section { margin-top:44px; }
+  h2 { font-size:24px; margin:0 0 6px; }
+  .sub { color:var(--muted); margin:0 0 18px; font-size:14px; }
+  pre { background:var(--panel); border:1px solid var(--border); border-radius:12px; padding:14px 16px; overflow-x:auto; font-size:12.5px; color:var(--text); }
+  code { font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
+  .sha { color:var(--muted); font-size:12.5px; }
+  footer { margin-top:56px; padding-top:24px; border-top:1px solid var(--border); color:var(--muted); font-size:13px; text-align:center; }
+  .hint { color:var(--muted); font-size:12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <span class="mark">A</span>
+    <h1>Appenzeilv Workstation</h1>
+    <p class="tagline">Sovereign, local-first desktop command center for parallel AI coding agents. Run OpenCode, Claude, Gemini, Codex and more on your machine — each session in its own Git worktree.</p>
+    <span class="pill">Free &amp; open source · MIT License · No account required</span>
+  </header>
+
+  <div class="download-zone" id="download">
+    <h2 style="margin:0 0 4px">Download</h2>
+    <p class="sub" style="margin-bottom:8px">Latest release — auto-detects your platform.</p>
+    <div id="primary-download"></div>
+    <p class="detected" id="detected-os"></p>
+    <div class="os-grid" id="os-grid">
+      <div class="os-card" data-os="win">
+        <h3>Windows</h3>
+        <p>Windows 10/11 (x64). Installer <code>.exe</code>.</p>
+        <a class="btn btn-ghost" data-asset="win" href="https://github.com/azrilmln/AppenzeilvWorkstation/releases/latest">Windows installer (.exe)</a>
+      </div>
+      <div class="os-card" data-os="mac">
+        <h3>macOS</h3>
+        <p>Apple Silicon &amp; Intel. Disk image <code>.dmg</code>.</p>
+        <a class="btn btn-ghost" data-asset="mac-arm" href="https://github.com/azrilmln/AppenzeilvWorkstation/releases/latest">macOS Apple Silicon (arm64 .dmg)</a>
+        <a class="btn btn-ghost" data-asset="mac-x64" href="https://github.com/azrilmln/AppenzeilvWorkstation/releases/latest">macOS Intel (x64 .dmg)</a>
+      </div>
+      <div class="os-card" data-os="linux">
+        <h3>Linux</h3>
+        <p>Portable <code>.AppImage</code> or <code>.deb</code> package.</p>
+        <a class="btn btn-ghost" data-asset="appimage" href="https://github.com/azrilmln/AppenzeilvWorkstation/releases/latest">AppImage</a>
+        <a class="btn btn-ghost" data-asset="deb" href="https://github.com/azrilmln/AppenzeilvWorkstation/releases/latest">Debian/Ubuntu (.deb)</a>
+      </div>
+    </div>
+    <p class="hint" style="margin-top:14px">Or browse all assets on the <a href="https://github.com/azrilmln/AppenzeilvWorkstation/releases/latest" id="releases-fallback">GitHub Releases page</a>. <span id="version"></span></p>
+  </div>
+
+  <section>
+    <h2>Verify your download (SHA256)</h2>
+    <p class="sub">Every release ships a <code>SHA256SUMS.txt</code>. Verify integrity before installing.</p>
+    <p class="sha">1. Download the asset <strong>and</strong> <code>SHA256SUMS.txt</code> from the same release.<br>
+       2. Compare the checksum of your file against the matching line in <code>SHA256SUMS.txt</code>.</p>
+    <p class="hint">Windows (PowerShell):</p>
+    <pre><code>Get-FileHash .\Appenzeilv-Workstation-Setup.exe -Algorithm SHA256</code></pre>
+    <p class="hint">macOS / Linux:</p>
+    <pre><code>shasum -a 256 Appenzeilv-Workstation.dmg
+# or
+sha256sum Appenzeilv-Workstation.AppImage</code></pre>
+    <p class="hint">The printed hash must match the entry for your file in <code>SHA256SUMS.txt</code>. If it doesn't, re-download — do not install.</p>
+  </section>
+
+  <section>
+    <h2>Why Appenzeilv Workstation</h2>
+    <div class="features">
+      <div class="feature"><h3>Parallel agents, isolated worktrees</h3><p>Run many AI coding sessions at once on a single project; each session works in its own isolated Git worktree. Nothing clobbers your working tree.</p></div>
+      <div class="feature"><h3>Multi-engine, instant switching</h3><p>OpenCode (1-click auto-setup), Claude, Gemini, Codex, Antigravity, Hermes, OpenClaw. Switch Agent Assistant mid-chat from the composer.</p></div>
+      <div class="feature"><h3>Full model discovery + FREE tags</h3><p>Every available model, searchable; free-tier, zero-cost and local (<code>ollama/*</code>) models badged emerald FREE. Always-available custom model ID.</p></div>
+      <div class="feature"><h3>Smooth typewriter streaming</h3><p>Character-by-character streaming with adaptive catch-up, live reasoning, tool steps, task progress, and modified-files with 1-click revert.</p></div>
+      <div class="feature"><h3>Execution modes</h3><p>Planning, Fast, Ask. <code>@file</code> mentions, <code>/commands</code>, live Pause (Alt+P) / Resume / Stop (Esc).</p></div>
+      <div class="feature"><h3>Right Inspector</h3><p>Changes (Git diff &amp; revert), Files, Terminal. Review exactly what the agent modified.</p></div>
+      <div class="feature"><h3>Workspace Guard</h3><p>On by default. Blocks destructive commands and protects app, key, license and credential paths from spawned agents.</p></div>
+      <div class="feature"><h3>Calm Warm Graphite Dusk UI</h3><p>Frameless single-control titlebar, eye-comfort palette, upward-expanding composer, interactive first-launch tutorial.</p></div>
+      <div class="feature"><h3>Local-first &amp; private</h3><p>Your code stays on your machine. Agents authenticate with your own provider accounts. No telemetry required.</p></div>
+      <div class="feature"><h3>Cross-platform</h3><p>Windows, macOS (arm64 + x64), Linux (AppImage + deb). Zero-deploy — this page is static.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Build from source</h2>
+    <p class="sub">Requires Node ≥ 22.14 and pnpm ≥ 8.</p>
+    <pre><code>git clone https://github.com/azrilmln/AppenzeilvWorkstation
+cd AppenzeilvWorkstation
+pnpm install
+pnpm run build:frontend
+pnpm run build:main
+pnpm exec electron-builder --win --dir   # or --mac / --linux</code></pre>
+  </section>
+
+  <footer>
+    <p><strong>Appenzeilv Workstation</strong> — MIT License. © 2026 Azril Maulana. Free to use, modify, and distribute.</p>
+    <p><a href="https://github.com/azrilmln/AppenzeilvWorkstation">Source on GitHub</a> · <a href="https://github.com/azrilmln/AppenzeilvWorkstation/releases/latest">All releases</a> · <a href="https://azrilmln.github.io/AppenzeilvWorkstation/">Download site</a></p>
+    <p class="hint">This is a zero-dependency static page. No server deployment required.</p>
+  </footer>
+</div>
+
+<script>
+(function () {
+  var RELEASES_API = 'https://api.github.com/repos/azrilmln/AppenzeilvWorkstation/releases/latest';
+  var RELEASES_FALLBACK = 'https://github.com/azrilmln/AppenzeilvWorkstation/releases/latest';
+
+  function detectOS() {
+    var ua = (navigator.userAgent || '').toLowerCase();
+    var platform = (navigator.platform || '').toLowerCase();
+    if (ua.indexOf('win') !== -1 || platform.indexOf('win') !== -1) return 'win';
+    if (ua.indexOf('mac') !== -1 || platform.indexOf('mac') !== -1) {
+      // Apple Silicon vs Intel (best-effort; user can pick the other .dmg)
+      return 'mac-arm';
+    }
+    if (ua.indexOf('linux') !== -1 || platform.indexOf('linux') !== -1) return 'linux';
+    return 'win';
+  }
+
+  function labelFor(kind) {
+    return {
+      win: 'Windows installer (.exe)',
+      'mac-arm': 'macOS Apple Silicon (arm64 .dmg)',
+      'mac-x64': 'macOS Intel (x64 .dmg)',
+      appimage: 'Linux AppImage',
+      deb: 'Linux .deb'
+    }[kind] || 'Download';
+  }
+
+  // Pick the right asset URL from a GitHub release payload.
+  function pickAssets(release) {
+    var assets = (release && release.assets) || [];
+    var out = {};
+    for (var i = 0; i < assets.length; i++) {
+      var name = (assets[i].name || '').toLowerCase();
+      var url = assets[i].browser_download_url;
+      if (!url) continue;
+      if (name.indexOf('.exe') !== -1 && !out.win) out.win = url;
+      if (name.indexOf('.dmg') !== -1) {
+        if (name.indexOf('arm64') !== -1 || name.indexOf('aarch64') !== -1 || name.indexOf('apple') !== -1) { if (!out['mac-arm']) out['mac-arm'] = url; }
+        else if (name.indexOf('x64') !== -1 || name.indexOf('intel') !== -1 || name.indexOf('x86_64') !== -1) { if (!out['mac-x64']) out['mac-x64'] = url; }
+        else { if (!out['mac-arm']) out['mac-arm'] = url; if (!out['mac-x64']) out['mac-x64'] = url; }
+      }
+      if (name.indexOf('.appimage') !== -1 && !out.appimage) out.appimage = url;
+      if (name.indexOf('.deb') !== -1 && !out.deb) out.deb = url;
+      if (name === 'sha256sums.txt') out.sha = url;
+    }
+    return out;
+  }
+
+  function setLink(selector, url) { var el = document.querySelector(selector); if (el && url) el.href = url; }
+
+  var os = detectOS();
+  var det = document.getElementById('detected-os');
+  var osName = os === 'win' ? 'Windows' : (os.indexOf('mac') === 0 ? 'macOS' : 'Linux');
+  if (det) det.textContent = 'Detected platform: ' + osName + '. Choose another platform below.';
+
+  // Primary CTA for the detected platform (falls back to Releases page).
+  var primary = document.getElementById('primary-download');
+  var primaryKind = os === 'win' ? 'win' : (os === 'mac-arm' ? 'mac-arm' : 'appimage');
+  function renderPrimary(url) {
+    if (!primary) return;
+    primary.innerHTML = '';
+    var a = document.createElement('a');
+    a.className = 'btn btn-primary';
+    a.href = url || RELEASES_FALLBACK;
+    a.textContent = (url ? 'Download for ' : 'Open Releases — download for ') + osName;
+    primary.appendChild(a);
+  }
+  renderPrimary(null);
+
+  // Highlight the detected OS card.
+  try {
+    var key = os === 'win' ? 'win' : (os.indexOf('mac') === 0 ? 'mac' : 'linux');
+    var card = document.querySelector('.os-card[data-os="' + key + '"]');
+    if (card) card.style.borderColor = 'rgba(217,119,87,0.5)';
+  } catch (e) {}
+
+  // Fetch live release assets; graceful fallback to the Releases page.
+  fetch(RELEASES_API, { headers: { 'Accept': 'application/vnd.github+json' } })
+    .then(function (r) { if (!r.ok) throw new Error('no release'); return r.json(); })
+    .then(function (release) {
+      var assets = pickAssets(release);
+      if (release && release.tag_name) {
+        var v = document.getElementById('version');
+        if (v) v.textContent = 'Latest: ' + release.tag_name + '.';
+      }
+      setLink('[data-asset="win"]', assets.win);
+      setLink('[data-asset="mac-arm"]', assets['mac-arm'] || assets['mac-x64']);
+      setLink('[data-asset="mac-x64"]', assets['mac-x64'] || assets['mac-arm']);
+      setLink('[data-asset="appimage"]', assets.appimage);
+      setLink('[data-asset="deb"]', assets.deb);
+      // rebuild primary with concrete URL
+      var chosen = assets[primaryKind] || assets.win || assets['mac-arm'] || assets.appimage || null;
+      renderPrimary(chosen);
+      // version badge on primary
+      if (primary && release && release.tag_name) {
+        var note = document.createElement('span');
+        note.className = 'hint';
+        note.style.display = 'block';
+        note.textContent = release.tag_name;
+        primary.appendChild(note);
+      }
+    })
+    .catch(function () {
+      // Offline / no API: keep graceful fallback to the GitHub Releases page.
+      renderPrimary(null);
+    });
+})();
+</script>
+</body>
+</html>
