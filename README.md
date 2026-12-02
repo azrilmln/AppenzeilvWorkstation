@@ -123,4 +123,4 @@ Dev mode: `pnpm dev`. Lint: `pnpm lint`. Typecheck: `pnpm typecheck`. Tests: `pn
 
 ## License
 
-MIT. See `LICENSE` for details. Appenzeilv Workstation is free to use, modify, and distribute.
+Proprietary / All Rights Reserved. See `LICENSE` for details. Official compiled binaries are free to download and use for personal or commercial work, but redistribution, reverse engineering, decompilation, or unauthorized copying of source or binaries is prohibited without written permission. Third-party open-source notices are preserved in `NOTICES`.
