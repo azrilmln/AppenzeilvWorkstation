@@ -1,95 +1,126 @@
-<p align="center">
-  <img src="assets/hero-banner.svg" alt="Appenzeilv Workstation — Multi-Agent Command Center" width="100%">
-</p>
-
-<p align="center">
-  <img alt="Version" src="https://img.shields.io/badge/version-1.0.0-D97757?style=flat-square">
-  <img alt="Platforms" src="https://img.shields.io/badge/platforms-Windows%20%7C%20macOS%20%7C%20Linux-22211E?style=flat-square">
-  <img alt="License" src="https://img.shields.io/badge/license-proprietary-141413?style=flat-square">
-</p>
-
 # Appenzeilv Workstation
 
-A sovereign, local-first desktop command center for parallel AI coding agents. Run Claude Code, OpenCode, Gemini, Codex, Antigravity, Hermes and OpenClaw in isolated Git worktrees — with a calm, warm, chat-first interface that stays out of your way.
+**Sovereign, local-first desktop command center for parallel AI coding agents.** v1.0.0
 
-<p align="center">
-  <img src="assets/workspace-preview.svg" alt="Animated workspace preview" width="100%">
-</p>
+Appenzeilv Workstation is a frameless desktop app that lets you run multiple AI coding agents in parallel on the same project — each in its own isolated Git worktree — with a calm, eye-comfort interface, live streaming, and built-in workspace safety. Your code stays on your machine; your keys stay with your provider.
 
-## Built for momentum
+## Download
 
-<div>
-  <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:12px;">
-    <div style="border:1px solid #2F2E2A; border-radius:14px; padding:16px; background:#191918;"><b style="color:#D97757;">Chat-first canvas</b><br>Distraction-free agent chat, starter prompts, inline reasoning and tool-call trace.</div>
-    <div style="border:1px solid #2F2E2A; border-radius:14px; padding:16px; background:#191918;"><b style="color:#D97757;">Adaptive engines</b><br>Auto-detects installed CLIs. Never defaults to a missing binary; Ready / Not installed at a glance.</div>
-    <div style="border:1px solid #2F2E2A; border-radius:14px; padding:16px; background:#191918;"><b style="color:#D97757;">Parallel worktrees</b><br>Launch isolated worktree sessions and monitor them side by side in Split View.</div>
-    <div style="border:1px solid #2F2E2A; border-radius:14px; padding:16px; background:#191918;"><b style="color:#D97757;">Slim inspector</b><br>Files, Changes, Live App and Terminal in a scrollable right rail, collapsed by default.</div>
-    <div style="border:1px solid #2F2E2A; border-radius:14px; padding:16px; background:#191918;"><b style="color:#D97757;">Universal attach</b><br>Native multi-file picker, drag-and-drop and clipboard paste for any file or image.</div>
-    <div style="border:1px solid #2F2E2A; border-radius:14px; padding:16px; background:#191918;"><b style="color:#D97757;">Live subagents</b><br>Worker counter, detail popover and <code>Alt+J</code> jump to the next approval.</div>
-    <div style="border:1px solid #2F2E2A; border-radius:14px; padding:16px; background:#191918;"><b style="color:#D97757;">Developer Studio</b><br>Key Studio, Remote Control Builder and Agent Matrix for developer-licensed users.</div>
-    <div style="border:1px solid #2F2E2A; border-radius:14px; padding:16px; background:#191918;"><b style="color:#D97757;">Sovereign security</b><br>Ed25519 machine-bound licensing, loopback OAuth, fuses and V8 bytecode protection.</div>
-    <div style="border:1px solid #2F2E2A; border-radius:14px; padding:16px; background:#191918;"><b style="color:#D97757;">Zero telemetry</b><br>No analytics, no tracking, no auto-update calls. Your code stays on your machine.</div>
-  </div>
-</div>
+**Zero-deploy download site:** https://azrilmln.github.io/AppenzeilvWorkstation/
 
-## 1-Click GitHub activation
+**Direct releases:** https://github.com/azrilmln/AppenzeilvWorkstation/releases/latest
 
-1. Launch Appenzeilv Workstation.
-2. Click **Continue with GitHub**. Your browser opens the OAuth flow; the app starts a temporary `127.0.0.1` loopback callback.
-3. Approve in GitHub. The signed, machine-bound license is returned straight to the running app and the window comes to the foreground.
+- **Windows** — installer `.exe`
+- **macOS** — `.dmg` (Apple Silicon arm64 + Intel x64)
+- **Linux** — `.AppImage` or `.deb`
 
-Air-gapped? Expand **Or activate with an offline Access Key** and paste an `APZ-PUB-…` or `APZ-DEV-…` key. The `appenzeilv://auth?token=…` deep link remains supported as a fallback.
-
-## Download & install
-
-Get installers from the [latest release](https://github.com/azrilmln/AppenzeilvWorkstation/releases/latest).
-
-### Windows
-Run `Appenzeilv Workstation-*-Windows-x64.exe`. On SmartScreen, choose **More info → Run anyway** (v1.0 is unsigned).
-
-### macOS
-Download the `.dmg` matching your chip: **arm64** for Apple Silicon, **x64** for Intel. After copying to `/Applications`, clear the quarantine flag:
-
-```bash
-xattr -cr "/Applications/Appenzeilv Workstation.app"
-```
-
-### Linux
-AppImage:
-
-```bash
-chmod +x Appenzeilv-Workstation-*.AppImage
-./Appenzeilv-Workstation-*.AppImage
-```
-
-Debian:
-
-```bash
-sudo dpkg -i Appenzeilv-Workstation-*.deb
-```
-
-### First-Launch OS Verification
-
-Every release ships a `SHA256SUMS.txt` alongside the installers and `latest*.yml` / `.blockmap` files. Verify your download before opening it:
+Every release ships a `SHA256SUMS.txt`. Verify integrity before installing:
 
 ```bash
 # Windows (PowerShell)
-Get-FileHash .\Appenzeilv-Workstation-*.exe -Algorithm SHA256
+Get-FileHash .\Appenzeilv-Workstation-Setup.exe -Algorithm SHA256
 # macOS / Linux
-shasum -a 256 Appenzeilv-Workstation-*
+shasum -a 256 Appenzeilv-Workstation.dmg
+# or
+sha256sum Appenzeilv-Workstation.AppImage
 ```
 
-Compare the printed hash with the matching line in `SHA256SUMS.txt`. This is an independently signed indie release, so your OS may show a one-time prompt:
+The printed hash must match the matching line in `SHA256SUMS.txt`. If it doesn't, re-download — do not install.
 
-- **Windows SmartScreen:** *More info → Run anyway*.
-- **macOS Gatekeeper:** right-click the app → **Open**, or clear the quarantine attribute:
-  ```bash
-  xattr -cr "/Applications/Appenzeilv Workstation.app"
-  ```
-- **Linux:** mark the AppImage executable (`chmod +x`) before launching.
+## Supported AI coding agents
 
-No account, telemetry, or background service is required to complete first launch.
+- **OpenCode Agent Assistant** — default, with **1-click auto-setup** (installs in one click if missing, no terminal or restart)
+- **Claude Agent Assistant**
+- **Gemini Agent Assistant**
+- **Codex Agent Assistant**
+- **Antigravity Agent Assistant**
+- **Hermes Agent Assistant**
+- **OpenClaw Agent Assistant**
 
-## Privacy
+Switch Agent Assistant any time from the bottom-right composer agent switcher. The top titlebar shows a read-only status badge with a ready/not-installed dot and the full agent name.
 
-The workstation runs fully locally. The only optional network request is a short-lived fetch of the public `control.json` policy, which falls back to a cached copy offline. Source code is private; this repository contains only releases and public policy.
+No CLI agent is bundled; agents are discovered on your device. Agents authenticate with your own provider accounts/credentials.
+
+## Core features
+
+### Parallel agents + Git worktrees
+- Run many sessions at once on a single project; each session works in its own **isolated Git worktree**.
+- **Split View** to compare sessions side by side.
+- Workspace + per-session **Checkpoints** to snapshot and restore.
+- Rebase/squash helpers and a full diff viewer in the Inspector.
+- Revert a turn's changes with one click.
+
+### Chat composer
+- **Upward-expanding** composer (grows with your prompt, capped, then scrolls).
+- **@file mentions** with fuzzy workspace file search and drag-drop attach.
+- **/commands** (plan, fix, test, review, explain, clear, compact, …).
+- **Execution Modes**: **Planning** / **Fast** / **Ask**.
+- Reasoning **effort** control.
+- **Live Pause (Alt+P)**, **Resume**, and **Stop (Esc)** while an agent is running.
+
+### Dynamic model discovery + FREE badges
+- **Full dynamic model discovery** for the active agent — live list from your installation with **smart caching** and one-click **Refresh**.
+- **Searchable** upward Model popover.
+- **Crisp emerald `FREE` badge** on free-tier, zero-cost, and local models (models ending in `-free` / `:free`, zero-cost presets, known free models, `ollama/*` local models).
+- Always-available **custom model ID** input.
+- Auto/default plus agent-specific presets when offline.
+
+### Smooth streaming responses
+- **Typewriter text-by-text streaming**: smooth character-by-character reveal while the assistant responds, with **adaptive catch-up speed** so long replies never lag.
+- Subtle **warm terracotta typing cursor** at the active tip.
+- Instantly reveals the full final text the moment a run finishes, is canceled, or errors.
+- Live reasoning, tool steps, task progress, and modified-files cards.
+
+### Interactive first-launch tutorial
+- Clean, skippable, step-by-step interactive spotlight/glass walkthrough on first launch.
+- Re-open anytime with the **? Tutorial** button in the bottom-left sidebar or in Settings.
+- Covers 1-click setup, creating sessions, opening folders, switching agents, models & FREE tags, execution modes, `@file` / `/commands`, Pause/Stop, and the Right Inspector.
+
+### Frameless UI · Warm Graphite Dusk
+- **Frameless single-control Titlebar** with custom window controls; frameless drag region.
+- **Warm Graphite Dusk** eye-comfort palette: `#161618` / `#1C1C1F` backgrounds, `#D97757` warm terracotta accent.
+- **3-tab Right Inspector**: **Changes**, **Files**, **Terminal**.
+- **Workspace Guard** (on by default) to protect your workspace and block destructive commands.
+- Clear beginner-friendly tooltips on every button (title + aria-label + hover hint + keyboard shortcut).
+
+### Cross-platform
+- **Windows, macOS, Linux** builds.
+
+## Getting started
+
+1. **Install** Appenzeilv Workstation for your platform.
+2. **Open a folder** (your project) or create a new one.
+3. **Pick an Agent Assistant** in the composer. If no CLI agent is found, use **1-click OpenCode setup**.
+4. **Start chatting.** Your prompt streams back as a clean conversation with live reasoning and tool steps.
+
+A quick interactive **Tutorial** opens on first launch; re-open it anytime.
+
+## Keyboard shortcuts
+
+| Shortcut | Action |
+| --- | --- |
+| `Enter` | Send prompt |
+| `Shift+Enter` | New line in composer |
+| `Alt+P` | Pause / Resume agent |
+| `Esc` | Stop agent |
+| `Ctrl/Cmd+K` | Command palette |
+| `@` | File mention |
+| `/` | Slash commands |
+| `? Tutorial` | Open interactive beginner tutorial |
+
+## Building from source
+
+Requires **Node ≥ 22.14** and **pnpm ≥ 8**.
+
+```bash
+pnpm install
+pnpm run build:frontend
+pnpm run build:main
+pnpm exec electron-builder --win --dir   # or --mac / --linux
+```
+
+Dev mode: `pnpm dev`. Lint: `pnpm lint`. Typecheck: `pnpm typecheck`. Tests: `pnpm exec vitest run` (main) / `pnpm test` (e2e).
+
+## License
+
+MIT. See `LICENSE` for details. Appenzeilv Workstation is free to use, modify, and distribute.
