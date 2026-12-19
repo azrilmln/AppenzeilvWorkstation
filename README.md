@@ -6,7 +6,7 @@ Appenzeilv Workstation is a frameless desktop app that lets you run multiple AI 
 
 ## Download
 
-**Zero-deploy download site:** https://azrilmln.github.io/AppenzeilvWorkstation/
+[Download Appenzeilv](https://azrilmln.github.io/Azril-Maulana/#appenzeilv) · [Azril Maulana — Portfolio](https://azrilmln.github.io/Azril-Maulana/)
 
 **Direct releases:** https://github.com/azrilmln/AppenzeilvWorkstation/releases/latest
 
